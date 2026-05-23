@@ -1,0 +1,10 @@
+pandas==2.3.3
+numpy==2.2.6
+matplotlib
+seaborn
+pillow
+opencv-python
+scipy
+statsmodels
+scikit-learn
+jupyter

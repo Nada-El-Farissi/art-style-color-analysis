@@ -1,0 +1,30 @@
+WIKIART CLEANED DATASET SUMMARY
+==================================================
+
+Total images: 7,000
+Number of styles: 20
+Number of artists: 837
+Year range: 1148 - 2012
+
+Images per style:
+style
+Abstract Expressionism        350
+Art Nouveau Modern            350
+Romanticism                   350
+Rococo                        350
+Realism                       350
+Post Impressionism            350
+Pop Art                       350
+Northern Renaissance          350
+Naive Art Primitivism         350
+Minimalism                    350
+Mannerism Late Renaissance    350
+Impressionism                 350
+High Renaissance              350
+Fauvism                       350
+Expressionism                 350
+Early Renaissance             350
+Cubism                        350
+Color Field Painting          350
+Baroque                       350
+Symbolism                     350
